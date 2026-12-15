@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интеллектуальный медицинский кислородный генератор | PSA и VPSA</title>
+    <meta name="description" content="Решения для кислородоснабжения больниц и медицинских учреждений: кислородные генераторы PSA и VPSA, центральное газоснабжение, сервис и проектирование.">
+
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MNSRFW5R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: #1e2a3a;
+            line-height: 1.6;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .site-header {
+            background: #0b2d4e;
+            color: #fff;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .logo span { color: #4db8ff; }
+
+        .nav-links {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #e0e8f0;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: #4db8ff; }
+
+        .hero {
+            background: linear-gradient(135deg, #0b2d4e 0%, #1a4a7a 100%);
+            color: #fff;
+            padding: 60px 0 50px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.15rem;
+            max-width: 820px;
+            margin: 0 auto 22px;
+            opacity: 0.92;
+        }
+
+        .hero-badges {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.28);
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 0.95rem;
+        }
+
+        .stats {
+            background: #fff;
+            padding: 34px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .stat-card {
+            background: #0b2d4e;
+            color: #fff;
+            border-radius: 12px;
+            padding: 20px 16px;
+            text-align: center;
+        }
+
+        .stat-card .num {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1.1;
+            color: #4db8ff;
+        }
+
+        .stat-card .label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 6px;
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section:nth-child(even) {
+            background: #fff;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0b2d4e;
+            margin-bottom: 26px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 70px;
+            height: 4px;
+            background: #1a7fd4;
+            border-radius: 2px;
+        }
+
+        .section p {
+            font-size: 1.05rem;
+            color: #2c3e50;
+            margin-bottom: 18px;
+            max-width: 960px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 18px 0;
+        }
+
+        .features-list li {
+            padding: 8px 0 8px 30px;
+            position: relative;
+            font-size: 1.02rem;
+        }
+
+        .features-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #1a7fd4;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+            margin-top: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            padding: 24px 22px;
+            border-top: 4px solid #1a7fd4;
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: #0b2d4e;
+        }
+
+        .card p {
+            font-size: 0.98rem;
+            color: #4a5568;
+            margin-bottom: 0;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin: 24px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 12px 14px;
+            border: 1px solid #e2e8f0;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #0b2d4e;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) td {
+            background: #f7fafc;
+        }
+
+        .note {
+            font-size: 0.9rem;
+            color: #5a6a7a;
+            background: #eef6ff;
+            border-left: 4px solid #1a7fd4;
+            padding: 14px 16px;
+            border-radius: 6px;
+            margin-top: 16px;
+        }
+
+        .scheme {
+            background: #fff;
+            border-radius: 12px;
+            padding: 22px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+            margin: 22px 0;
+            overflow-x: auto;
+        }
+
+        .scheme h3 {
+            font-size: 1.1rem;
+            color: #0b2d4e;
+            margin-bottom: 16px;
+        }
+
+        .flow {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            min-width: 900px;
+        }
+
+        .flow-box {
+            background: #eef6ff;
+            border: 1px solid #b9d9f5;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 0.86rem;
+            color: #0b2d4e;
+            min-width: 130px;
+            text-align: center;
+        }
+
+        .flow-box.accent {
+            background: #dff5ea;
+            border-color: #8fd4b0;
+        }
+
+        .flow-box.warn {
+            background: #fff6df;
+            border-color: #e7c77a;
+        }
+
+        .arrow {
+            color: #1a7fd4;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #0b2d4e 0%, #1a4a7a 100%);
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            color: #fff;
+            margin-bottom: 14px;
+        }
+
+        .cta p {
+            color: #dce9f7;
+            max-width: 800px;
+            margin: 0 auto 18px;
+        }
+
+        .contact-icons {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .icon-btn {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.35);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .icon-btn:hover {
+            transform: translateY(-3px);
+            background: rgba(255,255,255,0.24);
+        }
+
+        .icon-btn svg {
+            width: 30px;
+            height: 30px;
+            display: block;
+        }
+
+        .icon-btn.whatsapp svg { fill: #ffffff; }
+        .icon-btn.email svg { fill: #ffffff; }
+
+        .contact-hint {
+            margin-top: 18px;
+            font-size: 0.95rem;
+            color: #cfe3f7;
+        }
+
+        .site-footer {
+            background: #0b2d4e;
+            color: #cbd5e0;
+            padding: 34px 0 20px;
+            text-align: center;
+        }
+
+        .site-footer p {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .header-inner { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#" class="logo">O₂<span>MED</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">О направлении</a></li>
+            <li><a href="#psa">PSA</a></li>
+            <li><a href="#vpsa">VPSA</a></li>
+            <li><a href="#compare">Сравнение</a></li>
+            <li><a href="#certificates">Сертификаты</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Интеллектуальный медицинский кислородный генератор</h1>
+        <p class="subtitle">Решения для кислородоснабжения больниц и медицинских учреждений</p>
+        <div class="hero-badges">
+            <span class="badge">Безопасно</span>
+            <span class="badge">Эффективно</span>
+            <span class="badge">Интеллектуально</span>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="num">2011</div>
+                <div class="label">год основания направления</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">30</div>
+                <div class="label">регионов сервисной сети</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">7</div>
+                <div class="label">региональных зон покрытия</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">100+</div>
+                <div class="label">медицинских учреждений</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container">
+        <h2>О направлении</h2>
+        <p>С 2011 года — оборудование и инжиниринг для медицинских учреждений. Выполняются проектирование, производство и поставка систем центрального газоснабжения для медицинских учреждений, а также комплексный медицинский инжиниринг.</p>
+        <p>Собственные разработки — кислородные установки PSA и VPSA на молекулярных ситах — сопровождаются от проекта до сервиса.</p>
+
+        <h3 style="margin: 28px 0 12px; color:#0b2d4e;">Направления деятельности</h3>
+        <ul class="features-list">
+            <li>Медицинские системы центрального газоснабжения</li>
+            <li>Молекулярно-ситовые кислородные установки PSA и VPSA</li>
+            <li>Барокамеры микродавления</li>
+            <li>Оборудование очистки воздуха</li>
+            <li>Медицинский инжиниринг: операционные, лаборатории, чистые помещения</li>
+            <li>Радиационная защита и очистка сточных вод</li>
+        </ul>
+
+        <h3 style="margin: 28px 0 12px; color:#0b2d4e;">Сертификаты и стандарты</h3>
+        <p>ISO9001 · ISO24001 · ISO13485 · отраслевые стандарты · пятизвёздочный сервис</p>
+        <p>Патенты и собственные разработки. Технологии PSA и VPSA разработаны самостоятельно; ряд технических решений защищён патентами. Региональные сервисные центры обеспечивают поддержку по всей стране.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Сервис и сотрудничество</h2>
+        <p>Региональные сервисные центры и поддержка 24/7.</p>
+
+        <div class="cards-grid">
+            <div class="card"><h3>2 ч</h3><p>реагирование на обращение</p></div>
+            <div class="card"><h3>12 ч</h3><p>выезд инженера в центральные города</p></div>
+            <div class="card"><h3>≤ 36 ч</h3><p>выезд в отдалённые районы</p></div>
+        </div>
+
+        <h3 style="margin: 30px 0 12px; color:#0b2d4e;">Преимущества сервиса</h3>
+        <ul class="features-list">
+            <li>Региональные сервисные центры по всей стране</li>
+            <li>Ведущие инженеры с опытом более 8 лет</li>
+            <li>Поставка оригинальных запчастей</li>
+            <li>Поддержка 24/7</li>
+            <li>Опциональный беспроводной удалённый мониторинг с SMS-оповещением</li>
+        </ul>
+
+        <h3 style="margin: 30px 0 12px; color:#0b2d4e;">Гарантии и обслуживание</h3>
+        <ul class="features-list">
+            <li>1 год гарантии на оборудование</li>
+            <li>Пожизненное сервисное обслуживание</li>
+            <li>Бесплатные консультации специалистов</li>
+            <li>Обучение персонала заказчика</li>
+        </ul>
+
+        <h3 style="margin: 30px 0 12px; color:#0b2d4e;">Сотрудничество и партнёрство</h3>
+        <p>Приглашаем к сотрудничеству дистрибьюторов, инжиниринговые компании и проектные организации.</p>
+        <ul class="features-list">
+            <li>Техническая документация и обучение партнёров</li>
+            <li>Совместная работа над проектами и тендерами</li>
+            <li>Поддержка при монтаже, пуске и эксплуатации</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section" id="compare">
+    <div class="container">
+        <h2>Практическое сравнение</h2>
+        <p>Жидкий кислород, баллонный кислород и кислородный концентратор при 5 м³/ч.</p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показатель</th>
+                        <th>Жидкий кислород</th>
+                        <th>Баллонный кислород</th>
+                        <th>Кислородный концентратор</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Объём кислорода</td><td>5 м³/ч</td><td>5 м³/ч</td><td>5 м³/ч</td></tr>
+                    <tr><td>Чистота, % (об.)</td><td>96 ± 3</td><td>96 ± 3</td><td>93 ± 3</td></tr>
+                    <tr><td>Стандарт</td><td>Медицинский кислород</td><td>Медицинский кислород</td><td>Медицинский кислород</td></tr>
+                    <tr><td>Рабочее давление</td><td>Регулируемое</td><td>Регулируемое</td><td>Регулируемое</td></tr>
+                    <tr><td>Установка</td><td>Вне помещения</td><td>В помещении</td><td>В помещении</td></tr>
+                    <tr><td>Управление</td><td>Ручное</td><td>Ручное</td><td>Автоматическое, без постоянного персонала</td></tr>
+                    <tr><td>Безопасность</td><td>Опасно: сверхнизкая температура</td><td>Опасно: помещение с высоким давлением</td><td>Наиболее безопасно: работа при низком давлении</td></tr>
+                    <tr><td>Ежегодное обслуживание</td><td>≈ 560 000 тенге</td><td>≈ 140 000 тенге</td><td>≈ 350 000 тенге</td></tr>
+                    <tr><td>Себестоимость за 5 м³</td><td>≈ 1 050 тенге</td><td>≈ 2 100 тенге</td><td>≈ 280 тенге</td></tr>
+                    <tr><td>Инвестиции в оборудование</td><td>≈ 14 000 000 тенге</td><td>≈ 1 750 000 тенге</td><td>≈ 26 600 000 тенге</td></tr>
+                    <tr><td>Затраты при 20 баллонах/день</td><td>≈ 21 000 тенге</td><td>≈ 42 000 тенге</td><td>≈ 5 600 тенге</td></tr>
+                    <tr><td>Годовые затраты</td><td>≈ 7 665 000 тенге</td><td>≈ 15 330 000 тенге</td><td>≈ 2 044 000 тенге</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p><strong>Вывод.</strong> При одинаковом объёме кислорода годовые затраты на концентратор ниже, чем при использовании жидкого или баллонного кислорода. Срок окупаемости зависит от выбранной мощности, тарифов, режима работы и комплектации.</p>
+
+        <div class="note">
+            Стоимость приведена в тенге для наглядности. Инвестиции в оборудование зависят от ряда факторов: география, количество отделений, коечный фонд, требуемая производительность, чистота кислорода, давление, комплектация и условия эксплуатации. Точные расчёты выполняются индивидуально.
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Схемы кислородоснабжения</h2>
+        <p>Линия может отличаться от изображения. Схемы иллюстративные; конфигурацию уточняйте при проектировании.</p>
+
+        <div class="scheme">
+            <h3>Система центрального кислородоснабжения с ДВОЙНОЙ защитой</h3>
+            <div class="flow">
+                <div class="flow-box">Компрессорно-осушительный блок</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Ресивер воздуха (манометр, клапан)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Фильтры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box accent">Основной блок генератора</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Расходомер</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Повысительный насос</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Ресивер кислорода (манометр, клапан)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Клапаны и манометры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Сигнализатор пониженного давления</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Стерилизатор</div>
+                <span class="arrow">→</span>
+                <div class="flow-box accent">В палатный корпус</div>
+            </div>
+            <div class="flow" style="margin-top:12px;">
+                <div class="flow-box warn">Заправочная рампа (баллоны, резерв)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Клапаны и манометры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Удалённый мониторинг (опция)</div>
+            </div>
+        </div>
+
+        <div class="scheme">
+            <h3>Система центрального кислородоснабжения с ТРОЙНОЙ защитой</h3>
+            <div class="flow">
+                <div class="flow-box">Компрессорно-осушительный блок</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Ресивер воздуха (манометр, клапан)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Фильтры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box accent">Основной блок генератора</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Расходомер</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Повысительный насос</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Ресивер кислорода (манометр, клапан)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Клапаны и манометры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Сигнализатор пониженного давления</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Стерилизатор</div>
+                <span class="arrow">→</span>
+                <div class="flow-box accent">В палатный корпус</div>
+            </div>
+            <div class="flow" style="margin-top:12px;">
+                <div class="flow-box warn">Рабочая рампа (баллоны)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box warn">Резервная рампа (баллоны)</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Клапаны и манометры</div>
+                <span class="arrow">→</span>
+                <div class="flow-box">Удалённый мониторинг (опция)</div>
+            </div>
+        </div>
+
+        <div class="note">
+            Примечание: повысительный насос устанавливается по требованию заказчика. Схемы иллюстративные; конфигурацию резервных контуров уточняйте при проектировании.
+        </div>
+    </div>
+</section>
+
+<section class="section" id="psa">
+    <div class="container">
+        <h2>Кислородные генераторы PSA</h2>
+        <p>Моноблочное медицинское оборудование с удалённой диагностикой GPRS.</p>
+
+        <div class="cards-grid">
+            <div class="card"><h3>1. Моноблочное исполнение</h3><p>Все узлы в одном корпусе, заводская сборка и испытания.</p></div>
+            <div class="card"><h3>2. Установка за 1 день</h3><p>Пуско-наладка на месте не требуется.</p></div>
+            <div class="card"><h3>3. Экономия площади на 40%</h3><p>Компактная компоновка по сравнению с раздельными системами.</p></div>
+            <div class="card"><h3>4. Комплектующие мирового уровня</h3><p>Ключевые компоненты ведущих мировых производителей.</p></div>
+            <div class="card"><h3>5. 3-колонный процесс</h3><p>Снижение энергопотребления на 25%.</p></div>
+            <div class="card"><h3>6. Стабильная чистота &gt; 93%</h3><p>Устойчивый выход кислорода при длительной работе.</p></div>
+            <div class="card"><h3>7. Гарантия 1 год</h3><p>Гарантия на всё оборудование и сервис по всей стране.</p></div>
+            <div class="card"><h3>8. Автоуправление и GPRS</h3><p>Работа без оператора, удалённая диагностика и предупреждение сбоев.</p></div>
+        </div>
+
+        <div class="note" style="margin-top:24px;">
+            Исполнения различаются по производительности, комплектации и условиям эксплуатации. Конкретная конфигурация подбирается под объект: коечный фонд, профиль, требуемый расход, чистота и давление кислорода.
+        </div>
+
+        <h3 style="margin: 36px 0 12px; color:#0b2d4e;">Технические параметры PSA</h3>
+        <p>Производительность 1–100 нм³/ч. Ниже приведены ориентировочные исполнения; конкретная конфигурация подбирается под объект.</p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Производительность, нм³/ч</th>
+                        <th>Чистота O₂, %</th>
+                        <th>Давление на выходе, МПа</th>
+                        <th>Мощность, кВт</th>
+                        <th>Число коек (ориентир.)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>1</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 5</td><td>≈ 20</td></tr>
+                    <tr><td>2</td><td>3,5</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 6,5</td><td>≈ 100</td></tr>
+                    <tr><td>3</td><td>5</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 10</td><td>≈ 150</td></tr>
+                    <tr><td>4</td><td>7,5</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 13</td><td>≈ 240</td></tr>
+                    <tr><td>5</td><td>10</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 16,5</td><td>≈ 300</td></tr>
+                    <tr><td>6</td><td>15</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 20</td><td>≈ 450</td></tr>
+                    <tr><td>7</td><td>20</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 28</td><td>≈ 600</td></tr>
+                    <tr><td>8</td><td>30</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 40</td><td>≈ 850</td></tr>
+                    <tr><td>9</td><td>40</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 58</td><td>≈ 1200</td></tr>
+                    <tr><td>10</td><td>50</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 78</td><td>≈ 1500</td></tr>
+                    <tr><td>11</td><td>60</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 98</td><td>≈ 1800</td></tr>
+                    <tr><td>12</td><td>80</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 120</td><td>≈ 2300</td></tr>
+                    <tr><td>13</td><td>100</td><td>93 ± 3</td><td>0,3–0,8 (регулируемое)</td><td>≤ 145</td><td>≈ 3000</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="note">
+            <strong>Примечания:</strong><br>
+            1. Рабочая температура оборудования 5–40 °C; в зоне установки — не выше 45 °C, помещение с хорошей вентиляцией.<br>
+            2. Число обслуживаемых коек приведено для ориентира; фактические данные — по поставляемой конфигурации и могут изменяться.<br>
+            3. Питание: 220/380 В, 50 Гц. Мощность в таблице — суммарная мощность установки, прочее оборудование — дополнительно.<br>
+            4. При требовании давления кислорода выше 0,5 МПа возможна установка повысительного насоса.<br>
+            5. Уровень шума при работе системы — около 85 дБ.
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Гарантия качества и патенты</h2>
+        <p>Надёжность, тишина и подтверждённое качество.</p>
+
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Стабильная работа</h3>
+                <p>Надёжность оборудования обеспечивается импортными ключевыми компонентами: молекулярное сито, пневмоавтоматика, системы управления и воздушные компрессоры ведущих мировых производителей. Единая заводская комплектация гарантирует стабильность параметров.</p>
+            </div>
+            <div class="card">
+                <h3>Экологичное шумоподавление</h3>
+                <p>Система проходит расчёт акустики и оснащается глушителями и шумоизоляцией. Уровень шума соответствует стандарту акустической среды, поэтому установка возможна рядом с рабочими зонами без помех для персонала.</p>
+            </div>
+        </div>
+
+        <div class="cards-grid" style="margin-top:22px;">
+            <div class="card"><h3>Импортные ключевые компоненты</h3><p>Молекулярное сито, пневмоавтоматика, системы управления, компрессоры.</p></div>
+            <div class="card"><h3>Акустический стандарт</h3><p>Шумоподавление и акустический расчёт по стандарту акустической среды.</p></div>
+            <div class="card"><h3>Патенты</h3><p>Собственные разработки и технические решения.</p></div>
+            <div class="card"><h3>Протоколы испытаний</h3><p>Подтверждение параметров оборудования.</p></div>
+        </div>
+
+        <div class="note">Протоколы испытаний и патентные свидетельства предоставляются по запросу.</div>
+    </div>
+</section>
+
+<section class="section" id="vpsa">
+    <div class="container">
+        <h2>Кислородные генераторы VPSA</h2>
+        <p>Вакуумно-адсорбционная технология для больших объёмов кислорода.</p>
+        <p>Установки VPSA построены на вакуумно-адсорбционной технологии с импортным молекулярным ситом и динамической системой управления. Простая конструкция, удобное управление и низкое энергопотребление делают их подходящими для высокогорных баз, гостиниц и объектов с большим расходом кислорода, а также источником диффузионного кислородоснабжения.</p>
+
+        <h3 style="margin: 28px 0 12px; color:#0b2d4e;">Основные узлы</h3>
+        <ul class="features-list">
+            <li>Вакуумный насос Рутса</li>
+            <li>Двухвальный электродвигатель</li>
+            <li>Воздуходувка Рутса</li>
+            <li>Воздушный фильтр</li>
+            <li>Впускной глушитель</li>
+            <li>Буферный ресивер кислорода</li>
+            <li>Площадка и адсорбционные колонны</li>
+            <li>Шумоподавляющая камера</li>
+            <li>Теплообменник</li>
+        </ul>
+
+        <h3 style="margin: 28px 0 12px; color:#0b2d4e;">Преимущества</h3>
+        <div class="cards-grid">
+            <div class="card"><h3>0,3–0,5 кВт·ч/нм³</h3><p>Низкое энергопотребление.</p></div>
+            <div class="card"><h3>50–500 м³/ч</h3><p>Большая производительность.</p></div>
+            <div class="card"><h3>21–93%</h3><p>Регулируемая чистота кислорода.</p></div>
+            <div class="card"><h3>&lt; 30 мин</h3><p>Быстрый запуск.</p></div>
+        </div>
+
+        <ul class="features-list" style="margin-top:20px;">
+            <li>Низкие затраты на площадь, обслуживание, монтаж и строительную часть</li>
+            <li>Высокая степень автоматизации: работа без постоянного дежурного, удалённый мониторинг</li>
+            <li>Гибкая настройка режимов и долговременная надёжность при непрерывной работе</li>
+            <li>Чистота кислорода соответствует национальному стандарту</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Мобильная модульная система</h2>
+        <p>Контейнерная установка PSA для полевых и стационарных больниц.</p>
+        <p>Медицинская контейнерная система — установка PSA в контейнерном исполнении. Доставляется вертолётом или автотранспортом в указанную точку, подключается к кислородной сети полевого или стационарного госпиталя и обеспечивает пациентов кислородом высокой чистоты и большого расхода.</p>
+
+        <div class="cards-grid">
+            <div class="card"><h3>1. Запуск одной кнопкой</h3><p>Простое управление, готовность к работе сразу после подключения.</p></div>
+            <div class="card"><h3>2. Безопасность</h3><p>Огнестойкие материалы, защита от поражения электрическим током.</p></div>
+            <div class="card"><h3>3. Экономичность</h3><p>Низкие затраты на электроэнергию и расходные материалы.</p></div>
+            <div class="card"><h3>4. Мобильность</h3><p>Без земляных работ, мобильный монтаж: подключение питания и трубопровода.</p></div>
+        </div>
+
+        <h3 style="margin: 28px 0 12px; color:#0b2d4e;">Условия эксплуатации</h3>
+        <ul class="features-list">
+            <li>Рабочая температура</li>
+            <li>Влажность при 25 °C</li>
+            <li>Высота над уровнем моря</li>
+            <li>Допустимая неровность площадки</li>
+        </ul>
+        <div class="note">На высоте более 5000 м допускается снижение мощности. Площадка развёртывания — обычная твёрдая поверхность.</div>
+    </div>
+</section>
+
+<section class="section" id="certificates">
+    <div class="container">
+        <h2>Сертификаты и лицензии</h2>
+        <p>Официальные разрешения и подтверждение качества.</p>
+
+        <div class="cards-grid">
+            <div class="card"><h3>1. Бизнес-лицензия</h3><p>Базовое разрешение на деятельность.</p></div>
+            <div class="card"><h3>2. Лицензия на производство медицинских изделий</h3><p>Производство медицинского оборудования.</p></div>
+            <div class="card"><h3>3. Лицензия на оборот (торговлю) медицинских изделий</h3><p>Реализация медицинских изделий.</p></div>
+            <div class="card"><h3>4. Санитарное разрешение на дезинфицирующие средства</h3><p>Санитарные требования.</p></div>
+            <div class="card"><h3>5. Регистрационные удостоверения на медицинские изделия</h3><p>Регистрация медицинских изделий.</p></div>
+            <div class="card"><h3>6. Строительные сертификаты и сертификаты на монтаж</h3><p>Монтажные и строительные работы.</p></div>
+            <div class="card"><h3>7. Лицензия на специальное оборудование</h3><p>Специальное оборудование.</p></div>
+            <div class="card"><h3>8. Системы менеджмента</h3><p>ISO9001, ISO24001, ISO13485 и отраслевые стандарты.</p></div>
+        </div>
+
+        <div class="note">Копии сертификатов и лицензий предоставляются по запросу.</div>
+    </div>
+</section>
+
+<section class="cta" id="contacts">
+    <div class="container">
+        <h2>Свяжитесь с нами</h2>
+        <p>Чтобы мы могли корректно сориентировать по оборудованию, укажите количество койко-мест, профиль учреждения, текущий источник кислорода (жидкий, баллоны, генератор), ориентировочный расход и удобный контакт.</p>
+        <p>Если нужен опросный лист — просто напишите, отправим. Без навязчивых звонков: только WhatsApp и e-mail.</p>
+
+        <div class="contact-icons">
+            <a href="https://wa.me/77777717707" class="icon-btn whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12.04 2C6.56 2 2.13 6.43 2.13 11.91c0 1.75.46 3.46 1.33 4.97L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.48 0 9.91-4.43 9.91-9.91C21.96 6.43 17.52 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.25-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.66.8-.81.96-.15.17-.3.19-.55.06-.25-.12-1.06-.39-2.02-1.25-.75-.67-1.25-1.5-1.4-1.75-.15-.25-.02-.38.11-.5.11-.11.25-.3.37-.45.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.42-.55-.42-.14 0-.3-.02-.46-.02-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/>
+                </svg>
+            </a>
+            <a href="mailto:akhmetsaule5@gmail.com" class="icon-btn email" aria-label="E-mail" title="E-mail">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.24-8 5-8-5V6l8 5 8-5v2.24Z"/>
+                </svg>
+            </a>
+        </div>
+        <p class="contact-hint">Нажмите на значок, чтобы связаться</p>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>© 2025. Все права защищены.</p>
+        <p>Кислородные генераторы PSA и VPSA · Системы центрального кислородоснабжения · Медицинский инжиниринг</p>
+        <p>Технические параметры, внешний вид, комплектация и иллюстрации приведены для ознакомления и могут быть изменены без предварительного уведомления; окончательные данные определяются условиями поставки и договором.</p>
+    </div>
+</footer>
+
+</body>
+</html>
